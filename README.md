@@ -21,6 +21,10 @@ A fast, lightweight notepad for your desktop. Open it, write, and find your note
 |---|---|
 | ![A note with a flowchart and a table, with several notes open in tabs](screenshots/flowchart-and-tables.png) | ![The Note menu open on Insert diagram, listing the templates](screenshots/insert-diagram.png) |
 
+**Encrypted notes** stay locked until you enter the password, or unlock them from your password manager:
+
+![A locked encrypted note asking for its password, with an option to unlock it from NordPass](screenshots/encrypted-note.png)
+
 ## Download
 
 Get the latest version from **[Releases](../../releases/latest)**.
