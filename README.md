@@ -4,6 +4,8 @@ A fast, lightweight notepad for your desktop. Open it, write, and find your note
 
 > **Language:** Lumipad is currently available in **Spanish only**. Support for more languages is planned for future updates.
 
+![Lumipad showing a Markdown note with a task list and a Gantt chart](screenshots/diagrams-gantt.png)
+
 ## Features
 
 - **Quick notes with tabs.** Keep several notes open at once. Everything saves automatically as you type.
@@ -14,6 +16,10 @@ A fast, lightweight notepad for your desktop. Open it, write, and find your note
 - **Works with Obsidian.** Sync notes with an Obsidian vault, and import or export Markdown.
 - **AI access, on your terms.** Lumipad includes an MCP server so AI assistants can read and write your notes, with access granted per folder or note, including read-only.
 - **Automatic updates.** On Windows and Debian/Ubuntu, Lumipad tells you when a new version is out and installs it with one click.
+
+| Flowcharts and tables | Ten diagram templates |
+|---|---|
+| ![A note with a flowchart and a table, with several notes open in tabs](screenshots/flowchart-and-tables.png) | ![The Note menu open on Insert diagram, listing the templates](screenshots/insert-diagram.png) |
 
 ## Download
 
